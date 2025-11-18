@@ -322,3 +322,6 @@ For questions or support:
 - [🎯 Project Presentation](docs/presentation.pptx)
 
 **⭐ If you find this project useful, please give it a star!**
+
+
+## Visual Output at: https://claude.ai/public/artifacts/92026b8f-8c0a-4925-b717-f5d6b68ccbb8
